@@ -1,0 +1,81 @@
+body{ 
+     font-family: "Manrope", sans-serif;
+}
+
+.container{
+box-sizing: border-box;
+width: 1150px;
+margin: 0 auto;
+
+}
+
+h1
+{color:#000000;
+line-height: 60px;
+font-weight: 400;
+font-size: 60px;
+width: 956px;
+height: 120px;
+margin-top: 127px;
+letter-spacing: -3%;
+}
+
+
+.non{
+font-weight: 400;
+font-size: 20px;
+line-height: 28px;
+width: 430px;
+height: 81px;
+padding-left: 40px;
+padding-top: 379px;
+color: #ffffff;
+letter-spacing: -3%;
+}
+
+.word{
+font-size: 18px;
+line-height: 100%;
+font-weight: 400;
+width: 51px;
+height: 25px;
+margin-top: 150px;
+letter-spacing: -3%;
+}
+ 
+.grid{
+font-size: 45px;
+line-height: 61px;
+font-weight: 400;
+width: 1048px;
+height: 366px;
+margin-top: 10px;
+margin-left: 3px;
+letter-spacing: -3%;
+}
+
+.photounder{
+     width: 1150px;
+   height: 500px;
+ background-image: url(../resource/Rectangle\ 1.jpg);
+ background-size:contain;
+ background-repeat: no-repeat; 
+margin-top: 30px;
+}
+
+
+a{
+display: inline-block;
+margin-top: 30px;
+border: #AD1818;
+background-color:#AD1818;
+color: #ffffff;
+padding:  20px 40px;
+font-size: 20px;
+text-align: center;
+font-weight: 400;
+border-radius:5px ;
+letter-spacing: -3%;
+text-decoration: none;
+}
+
